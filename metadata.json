@@ -1,0 +1,6 @@
+{
+  "name": "Holm Cafe - Zamalek, Cairo",
+  "description": "Your neighborhood's potluck cafe in Zamalek, Cairo. Specialty single-origin coffee, all-day artisanal brunch, two-story workspace vibes, and event catering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
